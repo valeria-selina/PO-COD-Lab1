@@ -20,6 +20,16 @@ git log --oneline --graph --all
 
 Для отдельного изменения README в отчёте использовалась ветка `feature-readme`. После редактирования файл индексируется командой `git add README.md` и фиксируется командой `git commit`. Затем изменения можно объединить с основной веткой командой `git merge feature-readme`. Для синхронизации с GitHub используются `git pull --ff-only` и `git push`.
 
+### Как проверить ветку на GitHub
+
+Основная ветка репозитория называется `main`. Чтобы увидеть коммиты ветки `feature-readme` и сравнить её правку README с `main`, выполните в локальной копии:
+
+```bash
+git fetch origin
+git log --oneline origin/main..origin/feature-readme
+git diff origin/main...origin/feature-readme -- README.md
+```
+
 ## ЛР № 2. Совместная работа в GitHub
 
 [Цель, учебный README и порядок работы с Pull Request](lab2/README.md).
