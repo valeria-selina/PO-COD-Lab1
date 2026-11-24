@@ -15,3 +15,8 @@
 3. Добавить сведения об исполнителе и зафиксировать правку коммитом `Add authors`.
 4. Открыть Pull Request из `po_cod_changes` в основную ветку. В отчёте основной веткой является `main`.
 5. На вкладке **Files changed** проверить разницу, затем слить Pull Request и проверить итоговый README в основной ветке. После слияния рабочую ветку можно удалить.
+
+
+## Результат на GitHub
+
+[Pull Request №1](https://github.com/valeria-selina/PO-COD-Lab1/pull/1) объединил ветку `po_cod_changes` с `main`. В Pull Request видны оба коммита — `Add goal section` и `Add authors`.
